@@ -265,9 +265,12 @@
             <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-core</code><p class="mt-1 text-xs text-slate-400">Browser core: tabs, navigation, history, bookmarks, config</p></div>
             <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-engine-api</code><p class="mt-1 text-xs text-slate-400">Public facade for embedders</p></div>
             <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-cli</code><p class="mt-1 text-xs text-slate-400">Developer CLI: parse/style/layout/paint/fetch/navigate/js</p></div>
-            <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-devtools</code><p class="mt-1 text-xs text-slate-400">CDP server (127.0.0.1:9222, loopback-only, opt-in)</p></div>
-            <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-bidi</code><p class="mt-1 text-xs text-slate-400">WebDriver BiDi server (127.0.0.1:9223, loopback-only)</p></div>
+            <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-devtools</code><p class="mt-1 text-xs text-slate-400">CDP server (127.0.0.1:9222, Playwright path, loopback-only, opt-in)</p></div>
+            <div class="rounded-lg border border-border bg-surface/50 p-4"><code class="font-mono text-sm font-semibold text-orange-400">veyra-bidi</code><p class="mt-1 text-xs text-slate-400">WebDriver BiDi server (127.0.0.1:9223, Puppeteer path, 62/69 + 24/24 events, loopback-only)</p></div>
           </div>
+<div class="mt-3 rounded-lg border border-dashed border-slate-500 p-4"><code class="font-mono text-sm font-semibold text-slate-300">veyra-jit — RENCANA</code><p class="mt-1 text-xs text-slate-400">Roadmap only: Cranelift JIT as its own crate. Linux spike passed, profiling done, Boa fork not yet approved. No --features jit exists today.</p></div>
+<div id="arch-info" class="mt-3 rounded-lg border border-border p-4 text-sm text-slate-300">Click a crate card to inspect it.</div>
+<script>document.querySelectorAll('#architecture .grid > div').forEach(c=>{c.style.cursor='pointer';c.onclick=()=>{document.getElementById('arch-info').innerHTML=c.innerHTML}})</script>
         </section>
 
         <!-- JavaScript & Automation -->
